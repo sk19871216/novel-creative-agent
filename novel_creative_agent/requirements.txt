@@ -1,0 +1,20 @@
+# 小说创意助手 Agent 依赖
+
+# 核心依赖
+pathlib2>=2.3.7
+pydantic>=2.0.0
+
+# API 调用（MiniMax API）
+anthropic>=0.18.0
+
+# 可选：其他 API
+# openai>=1.0.0      # OpenAI API
+
+# 测试
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# 开发
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
